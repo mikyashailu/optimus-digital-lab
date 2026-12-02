@@ -1,6 +1,8 @@
 # Optimus Digital Lab
 
-Canonical source repository for the Optimus Digital Lab storefront at https://store.techoptimus.net.
+Canonical source repository for Optimus Digital Lab. The branded storefront is not yet verified as buyer-ready.
+
+**Business purchasing:** [Enquire about the Jewelry AI Product Photography System](BUSINESS_PURCHASES.md) (registered businesses only; invoice/payment arranged separately after eligibility and product-version confirmation).
 
 ## Production guardrails
 
